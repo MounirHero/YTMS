@@ -3,8 +3,7 @@
 YouTube and YouTube Music on the PS5, in one app.
 
 This started as the YouTube tile inside PS Play, but it got big enough that I pulled it out and rewrote it as its own
-app. Nothing is shared with PS Play anymore: own executable, own helper, own data folder. If you used the old PYMS
-build, this is the same idea, just a lot more finished.
+app. Nothing is shared with PS Play anymore: own executable, own helper, own data folder.
 
 ![YTMS search](screenshots/04-search.png)
 
